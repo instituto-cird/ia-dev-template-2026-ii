@@ -43,6 +43,20 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). *Levels of Autono
 | Qué decisión fue propia | Todo el trabajo fue propio|
 | Commit o PR | |
 
+### Entrada 001 · Lab 1 · Comparación de modelos
+
+| Campo | Detalle |
+|---|---|
+| Fecha | 2026-12-22 |
+| Herramienta | Claude Code (Opus 5.6) |
+| Nivel de autonomía | 4 aprobador |
+| Para qué se usó | Armar la cascada con las corridas guardadas y redactar `lab1/DECISION.md` |
+| Qué hizo la IA | Ejecutó `cascada --desde-resultados`, retiró la prueba corta del gráfico, analizó los CSV y redactó la decisión completa |
+| Qué hubo que corregir o rehacer | Pendiente de la revisión de la persona |
+| Cómo se verificó | Pruebas del kit y verificaciones de la CI en local; las cifras se tomaron de los CSV |
+| Qué decisión fue propia | Las corridas de los dos modelos son previas al uso del agente. La regla de ruteo es una propuesta de la IA, pendiente de aprobación |
+| Commit o PR | Rama `lab1/comparar-modelos` |
+
 <!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
 
 ---
