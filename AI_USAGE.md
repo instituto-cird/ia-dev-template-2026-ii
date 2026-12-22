@@ -43,6 +43,22 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). *Levels of Autono
 | Qué decisión fue propia | Todo el trabajo fue propio|
 | Commit o PR | |
 
+### Entrada 002 · Lab 2 · Spec v1 de reembolsos parciales
+
+| Campo | Detalle |
+|---|---|
+| Fecha | 2026-12-01 (spec generada) · 2026-12-22 (registro) |
+| Herramienta | Spec Kit (Specify CLI 0.12.11), integración Copilot |
+| Nivel de autonomía | PENDIENTE: lo completa la persona |
+| Mi hipótesis antes de pedir | PENDIENTE: no quedó registrada antes del pedido; no reconstruirla como si fuera previa |
+| Para qué se usó | Generar la primera versión de `specs/001-partial-refunds/spec.md` |
+| Pedido registrado en la spec | «reembolsos parciales. Los reembolsos parciales deben poder reembolsar una parte del monto total, solo hasta el monto total de la compra» |
+| Qué hizo la IA | Generó la spec y su checklist. Dejó 0 marcas `[NEEDS CLARIFICATION]`: resolvió lo no definido como supuestos |
+| Qué hubo que corregir o rehacer | Nada todavía: la v1 se guarda tal como se generó. Para auditar en la v2: falta `AMOUNT_EXCEEDS_BALANCE` y dice «compra completada» en lugar de «transacción aprobada» |
+| Cómo se verificó | PENDIENTE: auditoría del paso 3 del Lab 2 |
+| Qué decisión fue propia | PENDIENTE: lo completa la persona |
+| Commit o PR | Rama `m2/criterios-reembolso`. Claude Code redactó este registro y separó los commits |
+
 <!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
 
 ---
